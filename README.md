@@ -13,3 +13,6 @@ A REST API to register products, record stock entries and exits, and alert when 
 
 ## Status
 In progress.
+
+## Author
+Pamela Gimenez – Backend Developer (.NET)
