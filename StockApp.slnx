@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="StockApp.Api/StockApp.Api.csproj" />
+  <Project Path="StockApp.Tests/StockApp.Tests.csproj" />
+</Solution>
